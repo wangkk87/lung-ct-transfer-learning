@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35779111/README.md)
+
 # Lung Cancer Classification from CT Slices: Transfer Learning Under Patient-Level Evaluation
 
 Final project for DS 312 (Machine Learning), Keke Wang, Embry-Riddle Aeronautical University.
